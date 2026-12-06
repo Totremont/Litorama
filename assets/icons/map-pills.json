@@ -1,0 +1,41 @@
+{
+  "label-capsule": {
+    "x": 0,
+    "y": 0,
+    "width": 128,
+    "height": 32,
+    "pixelRatio": 2,
+    "stretchX": [
+      [
+        16,
+        112
+      ]
+    ]
+  },
+  "count-blue": {
+    "x": 0,
+    "y": 32,
+    "width": 48,
+    "height": 32,
+    "pixelRatio": 2,
+    "stretchX": [
+      [
+        16,
+        32
+      ]
+    ]
+  },
+  "count-green": {
+    "x": 0,
+    "y": 64,
+    "width": 48,
+    "height": 32,
+    "pixelRatio": 2,
+    "stretchX": [
+      [
+        16,
+        32
+      ]
+    ]
+  }
+}

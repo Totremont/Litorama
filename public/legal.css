@@ -1,0 +1,101 @@
+:root {
+    --primary: #006a60;
+    --on-primary: #ffffff;
+    --surface: #f6faf8;
+    --on-surface: #191c1b;
+    --on-surface-variant: #3f4947;
+    --outline: #dbe5e2;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65;
+    color: var(--on-surface);
+    background: var(--surface);
+}
+
+.site-header {
+    background: var(--primary);
+    color: var(--on-primary);
+    padding: 1rem 0;
+}
+
+.site-header nav {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 0 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+}
+
+.site-header a {
+    color: var(--on-primary);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.site-header a.brand {
+    font-size: 1.1rem;
+    margin-right: auto;
+}
+
+main {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3rem;
+}
+
+h1 {
+    font-size: 1.9rem;
+    line-height: 1.2;
+    margin: 0 0 1rem;
+    color: var(--primary);
+}
+
+h2 {
+    font-size: 1.25rem;
+    margin: 2rem 0 0.5rem;
+    color: var(--primary);
+}
+
+p {
+    margin: 0.75rem 0;
+}
+
+.lede {
+    font-size: 1.1rem;
+    color: var(--on-surface-variant);
+}
+
+a {
+    color: var(--primary);
+}
+
+.links {
+    margin: 1.5rem 0 0;
+    padding: 1rem;
+    background: #ffffff;
+    border: 1px solid var(--outline);
+    border-radius: 0.75rem;
+}
+
+.links a {
+    display: inline-block;
+    margin-right: 1rem;
+    font-weight: 600;
+}
+
+.site-footer {
+    border-top: 1px solid var(--outline);
+    color: var(--on-surface-variant);
+    font-size: 0.85rem;
+    padding: 1rem;
+    text-align: center;
+}
